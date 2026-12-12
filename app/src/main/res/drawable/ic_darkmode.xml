@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Center circle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:pathData="M50,30 A20,20 0 1,0 50,70 A20,20 0 1,0 50,30 Z" />
+    <!-- Vertical divider & left horizontal bars -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:pathData="M50,31 L50,69 M33,42 L49,42 M31,50 L49,50 M33,58 L49,58" />
+    <!-- 8 Sun rays -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M50,11 L50,20 M50,80 L50,89 M11,50 L20,50 M80,50 L89,50 M22,22 L29,29 M71,71 L78,78 M78,22 L71,29 M29,71 L22,78" />
+</vector>

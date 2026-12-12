@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Outer monitor bezel -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M14,16 L86,16 C89,16 91,18 91,21 L91,68 C91,71 89,73 86,73 L14,73 C11,73 9,71 9,68 L9,21 C9,18 11,16 14,16 Z" />
+    <!-- Inner screen line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:pathData="M15,61 L85,61" />
+    <!-- Power indicator dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,65 L82,65 L82,69 L78,69 Z" />
+    <!-- Stand neck & base -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M41,73 L38,84 M59,73 L62,84 M28,85 L72,85" />
+</vector>

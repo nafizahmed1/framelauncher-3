@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#9e9589">
+
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.115"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/txtDay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="26dp"
+            android:fontFamily="@font/josefin_slab"
+            android:letterSpacing="0.06"
+            android:text="FRIDAY"
+            android:textAllCaps="true"
+            android:textColor="#19202d"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/txtClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/josefin_slab"
+            android:text="03.56"
+            android:textColor="#19202d"
+            android:textSize="48sp" />
+
+        <TextView
+            android:id="@+id/txtDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="26dp"
+            android:fontFamily="@font/josefin_slab"
+            android:letterSpacing="0.06"
+            android:text="14 NOV 26"
+            android:textAllCaps="true"
+            android:textColor="#19202d"
+            android:textSize="22sp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/photoFrameBorder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#ffffff"
+        android:padding="2.5dp"
+        app:layout_constraintBottom_toTopOf="@+id/dockContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/topBar">
+
+        <ImageView
+            android:id="@+id/slideshowImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#9e9589"
+            android:scaleType="fitXY" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/dockContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:background="#99ffffff"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.072"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/photoFrameBorder">
+
+        <ImageButton
+            android:id="@+id/btnNetflix"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="46dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/pill_selector"
+            android:focusable="true"
+            android:nextFocusLeft="@+id/btnDarkMode"
+            android:nextFocusRight="@+id/btnYoutube"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_netflix" />
+
+        <ImageButton
+            android:id="@+id/btnYoutube"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="46dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/pill_selector"
+            android:focusable="true"
+            android:nextFocusLeft="@+id/btnNetflix"
+            android:nextFocusRight="@+id/btnVlc"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_youtube" />
+
+        <ImageButton
+            android:id="@+id/btnVlc"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="46dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/pill_selector"
+            android:focusable="true"
+            android:nextFocusLeft="@+id/btnYoutube"
+            android:nextFocusRight="@+id/btnPs5"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_vlc" />
+
+        <ImageButton
+            android:id="@+id/btnPs5"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="56dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/pill_selector"
+            android:focusable="true"
+            android:nextFocusLeft="@+id/btnVlc"
+            android:nextFocusRight="@+id/btnPs4"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_ps5" />
+
+        <ImageButton
+            android:id="@+id/btnPs4"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="56dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/pill_selector"
+            android:focusable="true"
+            android:nextFocusLeft="@+id/btnPs5"
+            android:nextFocusRight="@+id/btnSettings"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_ps4" />
+
+        <ImageButton
+            android:id="@+id/btnSettings"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="46dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/pill_selector"
+            android:focusable="true"
+            android:nextFocusLeft="@+id/btnPs4"
+            android:nextFocusRight="@+id/btnDisplay"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_settings" />
+
+        <ImageButton
+            android:id="@+id/btnDisplay"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="46dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/pill_selector"
+            android:focusable="true"
+            android:nextFocusLeft="@+id/btnSettings"
+            android:nextFocusRight="@+id/btnDarkMode"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_display" />
+
+        <ImageButton
+            android:id="@+id/btnDarkMode"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="46dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/pill_selector"
+            android:focusable="true"
+            android:nextFocusLeft="@+id/btnDisplay"
+            android:nextFocusRight="@+id/btnNetflix"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_darkmode" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
